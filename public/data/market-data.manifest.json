@@ -1,13 +1,13 @@
 {
   "counts": {
-    "cdi_rates": 8146,
+    "cdi_rates": 8148,
     "usd_rates": 8145
   },
   "coverage": {
-    "end_date": "2026-12-16",
+    "end_date": "2026-12-17",
     "start_date": "1994-07-01"
   },
-  "generated_at": "2026-12-19T01:29:06Z",
+  "generated_at": "2026-12-22T03:25:53Z",
   "latest": "market-data.latest.json",
   "schema_version": 1
 }
