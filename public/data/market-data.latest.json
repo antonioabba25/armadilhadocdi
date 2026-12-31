@@ -8158,13 +8158,13 @@
     "cdi_end_date": "2026-12-28",
     "cdi_start_date": "1994-07-04",
     "end_date": "2026-12-17",
-    "requested_end_date": "2026-12-30",
+    "requested_end_date": "2026-12-31",
     "requested_start_date": "1994-07-01",
     "start_date": "1994-07-01",
     "usd_end_date": "2026-12-17",
     "usd_start_date": "1994-07-01"
   },
-  "generated_at": "2026-12-30T02:53:14Z",
+  "generated_at": "2026-12-31T02:54:11Z",
   "limits": {
     "earliest_supported_date": "1994-07-01",
     "max_market_date_fallback_days": 15,
